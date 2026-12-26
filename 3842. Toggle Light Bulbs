@@ -1,0 +1,14 @@
+class Solution:
+    def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
+        st = [0] * 101
+        for x in bulbs:
+            st[x] ^= 1
+        return [i for i, x in enumerate(st) if x]
+
+        # st = set()
+        # for x in bulbs:
+        #     if x in st:
+        #         st.remove(x)
+        #     else:
+        #         st.add(x)
+        # return sorted(st)
